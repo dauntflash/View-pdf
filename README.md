@@ -1,4 +1,4 @@
-# Edit PDF
+# View PDF
 
 A PDF viewer and editor that runs entirely in your browser, built with Next.js, React, and TypeScript. Open a PDF, read it, search it, and print it. Your file is never uploaded anywhere.
 
